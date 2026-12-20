@@ -1,0 +1,5 @@
+id = "mori-forest"
+name = "Mori Forest"
+version = "1.0.0"
+contract = "1.20"
+description = "Mori Forest — OpenIdea's grey-green mung-bean forest theme for OpenCode Desktop."

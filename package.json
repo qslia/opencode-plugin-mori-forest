@@ -1,0 +1,30 @@
+{
+  "name": "opencode-plugin-mori-forest",
+  "version": "1.0.0",
+  "description": "Mori Forest — a calm, deep forest theme for OpenCode Desktop.",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "theme",
+    "mori-forest",
+    "forest"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qslia/opencode-plugin-mori-forest.git"
+  },
+  "homepage": "https://github.com/qslia/opencode-plugin-mori-forest#readme",
+  "bugs": {
+    "url": "https://github.com/qslia/opencode-plugin-mori-forest/issues"
+  },
+  "exports": {
+    "./gui-experimental": "./plugin.toml"
+  },
+  "files": [
+    "plugin.toml",
+    "init.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
