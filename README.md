@@ -6,8 +6,8 @@ A calm, grey-green mung-bean forest theme for OpenCode Desktop, derived from Ope
 ## Features
 
 - Light and dark mode use the **same** Mori Forest palette.
-- Command and code blocks use an ink-green background (`#449565`) instead of falling back to white.
-- Syntax highlighting and muted text are tuned for contrast on the ink-green code background.
+- Command and code blocks use a muted sage green (`#9bc4a1`) instead of falling back to white.
+- Syntax highlighting and muted text are tuned for contrast on the calm sage code background.
 
 ## Install
 
@@ -84,12 +84,17 @@ Key command-block colors:
 
 | Token | Value |
 | --- | --- |
-| `background-stronger` | `#449565` |
+| `background-stronger` | `#9bc4a1` |
+| `text-base` | `#344c38` |
 | `text-text-base` | `#0e1e10` |
 | `text-text-muted` | `#0b2416` |
-| `syntax-keyword` | `#0a1a28` |
-| `syntax-string` | `#071a10` |
-| `syntax-comment` | `#0b2416` |
+| `syntax-keyword` | `#1d4b68` |
+| `syntax-string` | `#1e5036` |
+| `syntax-comment` | `#354b3e` |
+| `syntax-primitive` | `#15514d` |
+| `syntax-property` | `#703a1c` |
+| `syntax-type` | `#574310` |
+| `syntax-constant` | `#6b2f5c` |
 
 ## Credits
 

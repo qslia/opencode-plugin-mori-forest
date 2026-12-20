@@ -2,7 +2,8 @@
 
 ## 修改文件
 
-- `C:\Users\qslia\.config\opencode\plugins\mori-forest\init.js`
+- `init.js`（同时同步到已安装插件：`C:\Users\qslia\.config\opencode\plugins\mori-forest\init.js`）
+- `README.md`、`CHANGES.md`：同步颜色说明
 
 ## 问题原因
 
@@ -12,23 +13,33 @@ OpenCode Desktop 中，AI 回答里的命令/代码块背景使用了 `backgroun
 
 ## 修改内容
 
-在 `moriForest.overrides` 中新增了代码块背景色，并同步调整了代码高亮及次级文字颜色，保证在墨绿色背景上的可读性：
+代码块背景最终改为中等明度的豆绿色 `#9bc4a1`：比之前的 `#449565` 明显提亮、不发黑，又比过亮的 `#d8e5da` 暗一档，接近 Mori Forest 页面底色 `#a9d2ae` 的灰绿体系，不会刺眼。同步调整代码高亮颜色，保证在中等亮度背景上的可读性。
 
 | Token | 修改后颜色 | 说明 |
 | --- | --- | --- |
-| `background-stronger` | `#449565` | 命令/代码块背景改为墨绿色 |
-| `text-text-muted` | `#0b2416` | 次级文字/无语言代码块文字加深 |
-| `syntax-comment` | `#0b2416` | 注释 |
-| `syntax-keyword` | `#0a1a28` | 关键字 |
-| `syntax-string` | `#071a10` | 字符串 |
-| `syntax-primitive` | `#1e1404` | 函数/原始类型 |
-| `syntax-variable` | `#06120b` | 变量 |
-| `syntax-property` | `#051713` | 属性 |
-| `syntax-type` | `#241603` | 类型 |
-| `syntax-constant` | `#1e1404` | 常量 |
-| `syntax-operator` | `#0a2015` | 运算符 |
-| `syntax-punctuation` | `#0b2416` | 标点 |
-| `syntax-object` | `#06120b` | 对象 |
+| `background-stronger` | `#9bc4a1` | 命令/代码块背景，中等明度豆绿 |
+| `text-base` | `#344c38` | 无语法着色代码文字（对比度 4.8:1） |
+| `text-text-base` | `#0e1e10` | 主文字 / Shell 命令文字（对比度 8.9:1） |
+| `text-text-muted` | `#0b2416` | 次级文字 / 纯文本代码块文字（对比度 8.5:1） |
+| `syntax-comment` | `#354b3e` | 注释，灰绿低饱和 |
+| `syntax-keyword` | `#1d4b68` | 关键字，雾蓝 |
+| `syntax-string` | `#1e5036` | 字符串，豆绿 |
+| `syntax-primitive` | `#15514d` | 函数 / 原始类型，青绿 |
+| `syntax-variable` | `#1f3027` | 变量，深墨绿 |
+| `syntax-property` | `#703a1c` | 属性，暖棕 |
+| `syntax-type` | `#574310` | 类型，橄榄 |
+| `syntax-constant` | `#6b2f5c` | 常量，灰紫 |
+| `syntax-operator` | `#37483c` | 运算符，灰绿 |
+| `syntax-punctuation` | `#37483c` | 标点，灰绿 |
+| `syntax-object` | `#1f3027` | 对象，深墨绿 |
+| `syntax-regexp` | `#374650` | 正则，蓝灰 |
+| `syntax-info` | `#6a2f7a` | 信息提示，灰紫 |
+| `syntax-diff-add` | `#1a5231` | Diff 新增，深豆绿 |
+| `syntax-diff-delete` | `#82281d` | Diff 删除，砖红 |
+
+上述代码高亮颜色在 `#9bc4a1` 背景上的对比度均达到 4.5:1 以上，整体保持 Mori Forest 的低饱和灰绿调性，避免纯白/过亮背景的眩光，也避免深墨绿背景的压抑感。
+
+之前使用的 `#449565` 背景配合 `text-base`（`#3e5741`）时，未着色代码文字对比度只有约 2.17:1，各语法色也偏近黑色；改成 `#d8e5da` 后虽然对比度足够，但亮度太高、刺眼；最终取中间值 `#9bc4a1` 并重新压暗语法色与次级文字，让文字清楚且长时间阅读更舒适。
 
 ## Light / Dark 统一
 

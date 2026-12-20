@@ -136,6 +136,8 @@
 
 ## 修改方案
 
+> 后续调整：用户反馈最初的 `#449565` 墨绿色背景过深、代码不易辨认；尝试原版 `--bg-island` `#d8e5da` 后又觉得太亮刺眼。最终采用中间明度的豆绿色 `#9bc4a1` 并重新调整语法色，当前最终取值见 `CHANGES.md` 和 `README.md`。
+
 修改文件：
 
     C:\Users\qslia\.config\opencode\plugins\mori-forest\init.js
